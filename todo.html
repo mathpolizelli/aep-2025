@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TODO LIST APP!!!</title>
+<link rel="stylesheet" href="todo.css">
+<style>
+body{background-color:white !important;}
+.container{width:100% !important}
+</style>
+</head>
+<body onload="loadTodos()" style="font-family: Arial; padding: 20px; background: #f0f0f0 !important;">
+
+<div class="container" style="max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 5px;">
+
+<h1 style="color: #333; text-align: center; font-size: 32px; margin-bottom: 20px;" onclick="alert('Welcome to TODO!')">
+MY TODO LIST APP
+</h1>
+
+<div style="margin-bottom: 20px;">
+<input type="text" id="todoInput" placeholder="Enter a todo..." style="width: 70%; padding: 10px; font-size: 16px; border: 2px solid #ddd; border-radius: 4px;" onkeypress="if(event.keyCode==13){addTodo();}">
+<button onclick="addTodo()" style="width: 25%; padding: 10px; font-size: 16px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 5px;">
+ADD
+</button>
+</div>
+
+<div style="margin-bottom: 10px;">
+<button onclick="deleteAll()" style="padding: 8px 15px; background-color: #f44336; color: white; border: none; border-radius: 4px; cursor: pointer;">
+Delete All
+</button>
+<button onclick="window.localStorage.clear(); alert('Everything cleared!'); location.reload();" style="padding: 8px 15px; background-color: #ff9800; color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 5px;">
+Clear Storage
+</button>
+</div>
+
+<ul id="todoList" style="list-style-type: none; padding: 0;">
+<!-- todos will appear here -->
+</ul>
+
+</div>
+
+<script src="todo.js"></script>
+<script>
+// some inline script too
+var x = 1;
+console.log("Page loaded: " + x);
+</script>
+
+</body>
+</html>
